@@ -1,0 +1,78 @@
+# Build output
+target/
+build/
+out/
+*.class
+*.log
+
+# Maven and Java dependencies
+.mvn/wrapper/maven-wrapper.jar
+**/target/
+**/build/
+**/out/
+
+# IDE and editor files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.apt_generated/
+.sts4-cache/
+*.iml
+*.ipr
+*.iws
+
+# Node and generated Vaadin artifacts
+node_modules/
+**/node_modules/
+frontend/generated/
+**/src/main/frontend/generated/
+vite.generated.ts
+**/vite.generated.ts
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+**/secrets/
+**/credentials/
+**/secrets.properties
+**/application-local.properties
+**/application-prod.properties
+**/application-local.yml
+**/application-prod.yml
+**/application-local.yaml
+**/application-prod.yaml
+
+# Certificates, keystores, and private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.p12
+**/keystore.p12
+id_rsa
+id_ed25519
+cloudflare*
+**/cloudflared/*
+
+# Database backups and dumps
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# Original academic documents and course-provided materials
+Module_*/**/*.docx
+
+# Source configuration files with hardcoded local credentials
+Module_2/2-2/module2/src/main/resources/application.properties
+Module_7/module7/src/main/resources/application.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
